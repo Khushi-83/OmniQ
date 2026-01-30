@@ -1,16 +1,10 @@
 # OmniQ
 
-Here you go — **direct copy-paste ready README content**, clean and minimal, **ending at Use Cases** as requested.
-
----
-
-# AskVault
-
 **AI-Powered Document & Multimedia Q&A Platform**
 
 ## Overview
 
-AskVault is a full-stack web application that enables users to interact intelligently with their documents and multimedia files. Users can upload PDFs, audio, and video files, then ask natural-language questions to an AI-powered chatbot that understands and responds based on the uploaded content.
+OmniQ is a full-stack web application that enables users to interact intelligently with their documents and multimedia files. Users can upload PDFs, audio, and video files, then ask natural-language questions to an AI-powered chatbot that understands and responds based on the uploaded content.
 
 The platform bridges the gap between static content and actionable insights by combining AI-driven question answering, summarization, and multimedia timestamp extraction.
 
